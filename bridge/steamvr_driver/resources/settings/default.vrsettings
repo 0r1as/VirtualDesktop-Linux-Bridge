@@ -1,0 +1,6 @@
+{
+	"driver_vdlinux": {
+		"enable": true,
+		"loadPriority": 100
+	}
+}

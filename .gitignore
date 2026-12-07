@@ -1,0 +1,10 @@
+# User-supplied installers / binaries (never commit)
+*.exe
+*.msi
+
+# Bridge build outputs
+/bridge/*/build/
+/bridge/steamvr_driver/bin/
+/bridge/**/*.dll
+/bridge/**/*.so
+/bridge/**/*.exe

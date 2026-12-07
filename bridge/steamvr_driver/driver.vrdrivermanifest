@@ -1,0 +1,9 @@
+{
+	"alwaysActivate": true,
+	"name": "vdlinux",
+	"directory": "",
+	"resourceOnly": false,
+	"hmd_presence": [
+		"*.*"
+	]
+}
